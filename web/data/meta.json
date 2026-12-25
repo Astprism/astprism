@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24 15:50:33",
-  "generatedAtUtc": "2026-12-24T07:50:20Z",
+  "generatedAt": "2026-12-25 15:20:46",
+  "generatedAtUtc": "2026-12-25T07:16:58Z",
   "year": 2026,
-  "today": "2026-12-24",
+  "today": "2026-12-25",
   "schedule": [
     "08:30",
     "13:00"
@@ -21,55 +21,55 @@
     {
       "channel": "ch03",
       "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
-      "ok": true,
-      "error": "",
-      "pages": 30,
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
       "found": 0,
       "category": "guokao"
     },
     {
       "channel": "ch04",
       "url": "https://www.lnrsks.com/html/gwy_zhaokaogonggao/",
-      "ok": true,
-      "error": "",
-      "pages": 30,
-      "found": 6,
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
       "category": "shengkao"
     },
     {
       "channel": "ch04",
       "url": "https://www.lnrsks.com/html/gwy_zhongyaotongzhi/",
-      "ok": true,
-      "error": "",
-      "pages": 8,
-      "found": 1,
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
       "category": "shengkao"
     },
     {
       "channel": "ch04",
       "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
-      "ok": true,
-      "error": "",
-      "pages": 30,
-      "found": 1,
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
       "category": "shengkao"
     },
     {
       "channel": "ch05",
       "url": "https://www.lnrsks.com/html/sydw_zhaopingonggao/",
-      "ok": true,
-      "error": "",
-      "pages": 30,
-      "found": 176,
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
       "category": "shiye"
     },
     {
       "channel": "ch05",
       "url": "https://www.lnrsks.com/html/sydw_zhongyaotongzhi/",
-      "ok": true,
-      "error": "",
-      "pages": 18,
-      "found": 1,
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
       "category": "shiye"
     },
     {
@@ -93,19 +93,19 @@
     {
       "channel": "ch09",
       "url": "https://www.lnrsks.com/html/gwy_zhaokaogonggao/",
-      "ok": true,
-      "error": "",
-      "pages": 21,
-      "found": 1,
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
       "category": "xds"
     },
     {
       "channel": "ch09",
       "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
-      "ok": true,
-      "error": "",
-      "pages": 21,
-      "found": 1,
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
       "category": "xds"
     },
     {
@@ -156,17 +156,17 @@
     {
       "channel": "ch14",
       "url": "https://edu.dl.gov.cn/",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
       "pages": 1,
-      "found": 3,
+      "found": 0,
       "category": "teacher"
     },
     {
       "channel": "ch14",
       "url": "https://edu.dl.gov.cn/col/col2840/index.html",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
       "pages": 1,
       "found": 0,
       "category": "teacher"
@@ -192,37 +192,37 @@
     {
       "channel": "ch16",
       "url": "https://www.lnrsks.com/html/sydw_zhaopingonggao/",
-      "ok": true,
-      "error": "",
-      "pages": 30,
-      "found": 24,
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
       "category": "yiliao"
     },
     {
       "channel": "ch16",
       "url": "https://www.lnrsks.com/html/sydw_zhongyaotongzhi/",
-      "ok": true,
-      "error": "",
-      "pages": 18,
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
       "found": 0,
       "category": "yiliao"
     },
     {
       "channel": "ch17",
       "url": "https://www.21wecan.com/wsrcw/wzzp/rczp.shtml",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "HTTP 403",
       "pages": 1,
-      "found": 11,
+      "found": 0,
       "category": "yiliao"
     },
     {
       "channel": "ch18",
       "url": "https://www.weirenjob.com/zczx/zpgg/",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "HTTP 405",
       "pages": 1,
-      "found": 30,
+      "found": 0,
       "category": "yiliao"
     },
     {
@@ -309,10 +309,10 @@
     {
       "channel": "ch34",
       "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "HTTP 412",
       "pages": 1,
-      "found": 1,
+      "found": 0,
       "category": "yinhang"
     },
     {
@@ -366,8 +366,10 @@
       "url": "https://www.lnrsks.com",
       "note": "辽宁考区考务安排由辽宁省人事考试中心发布。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "URLError: <urlopen error timed out>"
+      ],
       "yearCount": 0,
       "latest": ""
     },
@@ -378,8 +380,12 @@
       "url": "https://www.lnrsks.com",
       "note": "主管部门为辽宁省公务员局；每年设考录专题（如/html/2026sgwyzhuanti/）。市以下机关面试公告另在各市相关网站发布。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>"
+      ],
       "yearCount": 8,
       "latest": "2026-09-28"
     },
@@ -390,8 +396,11 @@
       "url": "https://www.lnrsks.com",
       "note": "集中招聘由辽宁省人力资源和社会保障厅组织，每年设招聘专题；省直单位自主招聘公告亦在此发布。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>"
+      ],
       "yearCount": 177,
       "latest": "2026-12-23"
     },
@@ -438,8 +447,11 @@
       "url": "https://www.lnrsks.com",
       "note": "由中共辽宁省委组织部组织；2027年度选调公告已于2026-12-23在该网发布，专题按年度更新。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>"
+      ],
       "yearCount": 1,
       "latest": "2026-12-23"
     },
@@ -498,8 +510,11 @@
       "url": "https://edu.dl.gov.cn",
       "note": "同时在大连市人社局官网rsj.dl.gov.cn发布；其他城市见各市人社局、教育局官网。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      ],
       "yearCount": 3,
       "latest": "2026-12-18"
     },
@@ -522,8 +537,11 @@
       "url": "https://www.lnrsks.com",
       "note": "与事业单位集中招聘同一渠道；省市医院自主招聘另见各医院官网。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>"
+      ],
       "yearCount": 24,
       "latest": "2026-12-18"
     },
@@ -534,8 +552,10 @@
       "url": "https://www.21wecan.com",
       "note": "委直属单位报名平台：https://socialexam.21wecan.com。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "HTTP 403"
+      ],
       "yearCount": 3,
       "latest": "2026-11-21"
     },
@@ -546,8 +566,10 @@
       "url": "https://www.weirenjob.com",
       "note": "国家卫生健康委人才交流服务中心所属线上招聘平台。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "HTTP 405"
+      ],
       "yearCount": 30,
       "latest": "2026-12-23"
     },
@@ -738,8 +760,10 @@
       "url": "https://www.cdb.com.cn",
       "note": "官方公告明确仅通过门户网站、中国公共招聘网和智联招聘发布；网申地址每年更换（如2027届cdb2027.zhaopin.com）。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "HTTP 412"
+      ],
       "yearCount": 1,
       "latest": "2026-09-11"
     },
@@ -813,7 +837,143 @@
   ],
   "total": 307,
   "detailErrors": 0,
-  "newThisRun": 15,
-  "okFeeds": 36,
-  "failedFeeds": []
+  "newThisRun": 5,
+  "okFeeds": 21,
+  "failedFeeds": [
+    {
+      "channel": "ch03",
+      "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
+      "category": "guokao"
+    },
+    {
+      "channel": "ch04",
+      "url": "https://www.lnrsks.com/html/gwy_zhaokaogonggao/",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
+      "category": "shengkao"
+    },
+    {
+      "channel": "ch04",
+      "url": "https://www.lnrsks.com/html/gwy_zhongyaotongzhi/",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
+      "category": "shengkao"
+    },
+    {
+      "channel": "ch04",
+      "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
+      "category": "shengkao"
+    },
+    {
+      "channel": "ch05",
+      "url": "https://www.lnrsks.com/html/sydw_zhaopingonggao/",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
+      "category": "shiye"
+    },
+    {
+      "channel": "ch05",
+      "url": "https://www.lnrsks.com/html/sydw_zhongyaotongzhi/",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
+      "category": "shiye"
+    },
+    {
+      "channel": "ch09",
+      "url": "https://www.lnrsks.com/html/gwy_zhaokaogonggao/",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
+      "category": "xds"
+    },
+    {
+      "channel": "ch09",
+      "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
+      "category": "xds"
+    },
+    {
+      "channel": "ch14",
+      "url": "https://edu.dl.gov.cn/",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "pages": 1,
+      "found": 0,
+      "category": "teacher"
+    },
+    {
+      "channel": "ch14",
+      "url": "https://edu.dl.gov.cn/col/col2840/index.html",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "pages": 1,
+      "found": 0,
+      "category": "teacher"
+    },
+    {
+      "channel": "ch16",
+      "url": "https://www.lnrsks.com/html/sydw_zhaopingonggao/",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch16",
+      "url": "https://www.lnrsks.com/html/sydw_zhongyaotongzhi/",
+      "ok": false,
+      "error": "URLError: <urlopen error timed out>",
+      "pages": 0,
+      "found": 0,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch17",
+      "url": "https://www.21wecan.com/wsrcw/wzzp/rczp.shtml",
+      "ok": false,
+      "error": "HTTP 403",
+      "pages": 1,
+      "found": 0,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch18",
+      "url": "https://www.weirenjob.com/zczx/zpgg/",
+      "ok": false,
+      "error": "HTTP 405",
+      "pages": 1,
+      "found": 0,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch34",
+      "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
+      "ok": false,
+      "error": "HTTP 412",
+      "pages": 1,
+      "found": 0,
+      "category": "yinhang"
+    }
+  ]
 }
