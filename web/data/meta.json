@@ -1,0 +1,819 @@
+{
+  "generatedAt": "2026-12-24 15:50:33",
+  "generatedAtUtc": "2026-12-24T07:50:20Z",
+  "year": 2026,
+  "today": "2026-12-24",
+  "schedule": [
+    "08:30",
+    "13:00"
+  ],
+  "timezone": "Asia/Shanghai",
+  "feeds": [
+    {
+      "channel": "ch01",
+      "url": "http://bm.scs.gov.cn/kl2027",
+      "ok": true,
+      "error": "",
+      "pages": 2,
+      "found": 2,
+      "category": "guokao"
+    },
+    {
+      "channel": "ch03",
+      "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
+      "ok": true,
+      "error": "",
+      "pages": 30,
+      "found": 0,
+      "category": "guokao"
+    },
+    {
+      "channel": "ch04",
+      "url": "https://www.lnrsks.com/html/gwy_zhaokaogonggao/",
+      "ok": true,
+      "error": "",
+      "pages": 30,
+      "found": 6,
+      "category": "shengkao"
+    },
+    {
+      "channel": "ch04",
+      "url": "https://www.lnrsks.com/html/gwy_zhongyaotongzhi/",
+      "ok": true,
+      "error": "",
+      "pages": 8,
+      "found": 1,
+      "category": "shengkao"
+    },
+    {
+      "channel": "ch04",
+      "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
+      "ok": true,
+      "error": "",
+      "pages": 30,
+      "found": 1,
+      "category": "shengkao"
+    },
+    {
+      "channel": "ch05",
+      "url": "https://www.lnrsks.com/html/sydw_zhaopingonggao/",
+      "ok": true,
+      "error": "",
+      "pages": 30,
+      "found": 176,
+      "category": "shiye"
+    },
+    {
+      "channel": "ch05",
+      "url": "https://www.lnrsks.com/html/sydw_zhongyaotongzhi/",
+      "ok": true,
+      "error": "",
+      "pages": 18,
+      "found": 1,
+      "category": "shiye"
+    },
+    {
+      "channel": "ch06",
+      "url": "https://rst.ln.gov.cn/rst/zxzx/gsgg/index.shtml",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 1,
+      "category": "shiye"
+    },
+    {
+      "channel": "ch07",
+      "url": "https://rsj.shenyang.gov.cn/zwgkzdgz/jycyxx/sydwzlxx/",
+      "ok": true,
+      "error": "",
+      "pages": 2,
+      "found": 0,
+      "category": "shiye"
+    },
+    {
+      "channel": "ch09",
+      "url": "https://www.lnrsks.com/html/gwy_zhaokaogonggao/",
+      "ok": true,
+      "error": "",
+      "pages": 21,
+      "found": 1,
+      "category": "xds"
+    },
+    {
+      "channel": "ch09",
+      "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
+      "ok": true,
+      "error": "",
+      "pages": 21,
+      "found": 1,
+      "category": "xds"
+    },
+    {
+      "channel": "ch11",
+      "url": "https://jyt.ln.gov.cn/jyt/gk/gsgg/index.shtml",
+      "ok": true,
+      "error": "",
+      "pages": 2,
+      "found": 0,
+      "category": "teacher"
+    },
+    {
+      "channel": "ch11",
+      "url": "https://jyt.ln.gov.cn/jyt/gk/zxtz/index.shtml",
+      "ok": true,
+      "error": "",
+      "pages": 2,
+      "found": 1,
+      "category": "teacher"
+    },
+    {
+      "channel": "ch12",
+      "url": "https://jyj.shenyang.gov.cn/tzgg/",
+      "ok": true,
+      "error": "",
+      "pages": 5,
+      "found": 0,
+      "category": "teacher"
+    },
+    {
+      "channel": "ch13",
+      "url": "https://www.sysksy.cn/ksdt/ksdt/",
+      "ok": true,
+      "error": "",
+      "pages": 4,
+      "found": 0,
+      "category": "teacher"
+    },
+    {
+      "channel": "ch13",
+      "url": "https://www.sysksy.cn/ksdt/sydwzpks/tzgg/",
+      "ok": true,
+      "error": "",
+      "pages": 4,
+      "found": 0,
+      "category": "teacher"
+    },
+    {
+      "channel": "ch14",
+      "url": "https://edu.dl.gov.cn/",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 3,
+      "category": "teacher"
+    },
+    {
+      "channel": "ch14",
+      "url": "https://edu.dl.gov.cn/col/col2840/index.html",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 0,
+      "category": "teacher"
+    },
+    {
+      "channel": "ch15",
+      "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/index.shtml",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 0,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch15",
+      "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/tzgg/index.shtml",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 0,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch16",
+      "url": "https://www.lnrsks.com/html/sydw_zhaopingonggao/",
+      "ok": true,
+      "error": "",
+      "pages": 30,
+      "found": 24,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch16",
+      "url": "https://www.lnrsks.com/html/sydw_zhongyaotongzhi/",
+      "ok": true,
+      "error": "",
+      "pages": 18,
+      "found": 0,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch17",
+      "url": "https://www.21wecan.com/wsrcw/wzzp/rczp.shtml",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 11,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch18",
+      "url": "https://www.weirenjob.com/zczx/zpgg/",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 30,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch19",
+      "url": "http://81rc.81.cn/sy/gzdt_210283/",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 7,
+      "category": "junren"
+    },
+    {
+      "channel": "ch19",
+      "url": "http://81rc.81.cn/sy/tzgg_210284/",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 3,
+      "category": "junren"
+    },
+    {
+      "channel": "ch21",
+      "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/index.html",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 28,
+      "category": "guoqi"
+    },
+    {
+      "channel": "ch24",
+      "url": "https://gzw.ln.gov.cn/gzw/xxgk/rs/zp/index.shtml",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 15,
+      "category": "guoqi"
+    },
+    {
+      "channel": "ch25",
+      "url": "https://gzw.shenyang.gov.cn/tzgg/",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 0,
+      "category": "guoqi"
+    },
+    {
+      "channel": "ch26",
+      "url": "http://job.mohrss.gov.cn/zdqyzpxx/index.jhtml",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 20,
+      "category": "guoqi"
+    },
+    {
+      "channel": "ch29",
+      "url": "https://www.boc.cn/aboutboc/bi4/",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 7,
+      "category": "yinhang"
+    },
+    {
+      "channel": "ch30",
+      "url": "http://job1.ccb.com/tran/WCCMainPlatV5?CCB_IBSVersion=V5&SERVLET_NAME=WCCMainPlatV5&TXCODE=NHR105&isAjaxRequest=true&isHomePageDisplay=1&isImpAnno=1",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 5,
+      "category": "yinhang"
+    },
+    {
+      "channel": "ch32",
+      "url": "http://www.psbc.com/cn/gyyc/rczp/qtzp/",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 1,
+      "category": "yinhang"
+    },
+    {
+      "channel": "ch34",
+      "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 1,
+      "category": "yinhang"
+    },
+    {
+      "channel": "ch35",
+      "url": "https://www.adbc.com.cn/n354735/n355043/index.html",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 0,
+      "category": "yinhang"
+    },
+    {
+      "channel": "ch36",
+      "url": "https://www.eximbank.gov.cn/cexim/xwzx/tzgg/rczp/index.html",
+      "ok": true,
+      "error": "",
+      "pages": 1,
+      "found": 3,
+      "category": "yinhang"
+    }
+  ],
+  "channels": [
+    {
+      "id": "ch01",
+      "name": "中央机关及其直属机构考试录用公务员专题网站（国家公务员局）",
+      "category": "guokao",
+      "url": "http://bm.scs.gov.cn/kl2027",
+      "note": "专题网址按年度更新（如kl2026→kl2027）。国家公务员局门户www.scs.gov.cn已于2026年8月底下线，公务员工作信息改由中央组织部相关网站发布，考录专题网站不受影响。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 2,
+      "latest": "2026-10-13"
+    },
+    {
+      "id": "ch02",
+      "name": "国考报名确认及准考证打印网址",
+      "category": "guokao",
+      "url": "http://gwy.cpta.com.cn",
+      "note": "网址在每年专题网站公告中公布（2027年度公告已确认此网址）。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch03",
+      "name": "辽宁人事考试网（国考辽宁考区）",
+      "category": "guokao",
+      "url": "https://www.lnrsks.com",
+      "note": "辽宁考区考务安排由辽宁省人事考试中心发布。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch04",
+      "name": "辽宁人事考试网",
+      "category": "shengkao",
+      "url": "https://www.lnrsks.com",
+      "note": "主管部门为辽宁省公务员局；每年设考录专题（如/html/2026sgwyzhuanti/）。市以下机关面试公告另在各市相关网站发布。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 8,
+      "latest": "2026-09-28"
+    },
+    {
+      "id": "ch05",
+      "name": "辽宁人事考试网",
+      "category": "shiye",
+      "url": "https://www.lnrsks.com",
+      "note": "集中招聘由辽宁省人力资源和社会保障厅组织，每年设招聘专题；省直单位自主招聘公告亦在此发布。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 177,
+      "latest": "2026-12-23"
+    },
+    {
+      "id": "ch06",
+      "name": "辽宁省人力资源和社会保障厅",
+      "category": "shiye",
+      "url": "https://rst.ln.gov.cn",
+      "note": "省级事业单位人事主管部门。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 1,
+      "latest": "2026-10-29"
+    },
+    {
+      "id": "ch07",
+      "name": "沈阳市人力资源和社会保障局",
+      "category": "shiye",
+      "url": "https://rsj.shenyang.gov.cn",
+      "note": "栏目路径：政务公开重点工作>就业创业信息>事业单位招录信息。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch08",
+      "name": "大连市人力资源和社会保障局",
+      "category": "shiye",
+      "url": "https://rsj.dl.gov.cn",
+      "note": "其他城市（鞍山、抚顺等）公告发布在各市人社局官网，模式与沈阳、大连相同。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch09",
+      "name": "辽宁人事考试网（选调生考试专题）",
+      "category": "xds",
+      "url": "https://www.lnrsks.com",
+      "note": "由中共辽宁省委组织部组织；2027年度选调公告已于2026-12-23在该网发布，专题按年度更新。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 1,
+      "latest": "2026-12-23"
+    },
+    {
+      "id": "ch10",
+      "name": "高校就业信息网（定向选调/校园招聘），示例：大连理工大学就业信息网",
+      "category": "xds",
+      "url": "https://job.dlut.edu.cn",
+      "note": "定向选调公告面向特定高校发布，须同时关注目标高校就业信息网及学校党委组织部通知。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch11",
+      "name": "辽宁省教育厅",
+      "category": "teacher",
+      "url": "https://jyt.ln.gov.cn",
+      "note": "省级公费师范生招聘由省教育厅、省人社厅联合组织。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 1,
+      "latest": "2026-12-08"
+    },
+    {
+      "id": "ch12",
+      "name": "沈阳市教育局",
+      "category": "teacher",
+      "url": "https://jyj.shenyang.gov.cn",
+      "note": "教师总公告由沈阳市人社局、市教育局、沈阳市考试院三网联合发布。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch13",
+      "name": "沈阳市考试院",
+      "category": "teacher",
+      "url": "https://www.sysksy.cn",
+      "note": "沈阳市教师招聘指定报名网站。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch14",
+      "name": "大连市教育局",
+      "category": "teacher",
+      "url": "https://edu.dl.gov.cn",
+      "note": "同时在大连市人社局官网rsj.dl.gov.cn发布；其他城市见各市人社局、教育局官网。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 3,
+      "latest": "2026-12-18"
+    },
+    {
+      "id": "ch15",
+      "name": "辽宁省卫生健康委员会",
+      "category": "yiliao",
+      "url": "https://wsjk.ln.gov.cn",
+      "note": "栏目：辽宁省卫生健康委直属事业单位公开招聘、公示公告。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch16",
+      "name": "辽宁人事考试网",
+      "category": "yiliao",
+      "url": "https://www.lnrsks.com",
+      "note": "与事业单位集中招聘同一渠道；省市医院自主招聘另见各医院官网。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 24,
+      "latest": "2026-12-18"
+    },
+    {
+      "id": "ch17",
+      "name": "中国卫生人才网（国家卫生健康委人才交流服务中心）",
+      "category": "yiliao",
+      "url": "https://www.21wecan.com",
+      "note": "委直属单位报名平台：https://socialexam.21wecan.com。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 3,
+      "latest": "2026-11-21"
+    },
+    {
+      "id": "ch18",
+      "name": "卫人就业网",
+      "category": "yiliao",
+      "url": "https://www.weirenjob.com",
+      "note": "国家卫生健康委人才交流服务中心所属线上招聘平台。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 30,
+      "latest": "2026-12-23"
+    },
+    {
+      "id": "ch19",
+      "name": "军队人才网",
+      "category": "junren",
+      "url": "http://www.81rc.mil.cn",
+      "note": "中央军委政治工作部组织；官方公告明确的指定信息发布网站。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 8,
+      "latest": "2026-12-08"
+    },
+    {
+      "id": "ch20",
+      "name": "军队人才网（备用域名）",
+      "category": "junren",
+      "url": "https://81rc.81.cn",
+      "note": "官方公告同时公布两个域名；指定移动端为“中国军号”APP、“八一通”APP。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch21",
+      "name": "国务院国资委官网“招聘”栏目",
+      "category": "guoqi",
+      "url": "https://www.sasac.gov.cn/n2588035/n2588325/n2588350/index.html",
+      "note": "栏目路径：政务公开>人事>招聘；含中央企业校园招聘专题。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 28,
+      "latest": "2026-12-24"
+    },
+    {
+      "id": "ch22",
+      "name": "国聘招聘平台（“国聘行动”官方平台）",
+      "category": "guoqi",
+      "url": "https://www.iguopin.com",
+      "note": "国资委、教育部、人社部等七部委支持的国家级就业工程官方招聘平台。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch23",
+      "name": "国资央企招聘平台",
+      "category": "guoqi",
+      "url": "https://cujiuye.iguopin.com",
+      "note": "国聘旗下国资央企招聘专区。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch24",
+      "name": "辽宁省国资委“招聘”栏目",
+      "category": "guoqi",
+      "url": "https://gzw.ln.gov.cn/xxgk/rs/zp/",
+      "note": "栏目路径：人事>招聘；省属国企招聘省级统一发布渠道。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 15,
+      "latest": "2026-12-15"
+    },
+    {
+      "id": "ch25",
+      "name": "沈阳市国资委",
+      "category": "guoqi",
+      "url": "https://gzw.shenyang.gov.cn",
+      "note": "通知公告栏目发布市属国企招聘及公示。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch26",
+      "name": "中国公共招聘网（人力资源和社会保障部）",
+      "category": "guoqi",
+      "url": "https://job.mohrss.gov.cn",
+      "note": "人社部公共招聘服务平台；具体企业招聘亦在其官网及官方公众号发布。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 20,
+      "latest": "2026-12-24"
+    },
+    {
+      "id": "ch27",
+      "name": "中国工商银行人才招聘网站",
+      "category": "yinhang",
+      "url": "https://job.icbc.com.cn",
+      "note": "官方公告明确的人才招聘官方网站；另有“中国工商银行人才招聘”微信公众号。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch28",
+      "name": "中国农业银行招聘网站",
+      "category": "yinhang",
+      "url": "https://career.abchina.com.cn",
+      "note": "官方公告明确的唯一官方渠道（另有“中国农业银行人才招聘”微信公众号），无内推。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch29",
+      "name": "中国银行官网“招聘信息”栏目",
+      "category": "yinhang",
+      "url": "https://www.boc.cn",
+      "note": "网申系统地址以当期公告为准（如2026年社招系统chrcmp.chinahr.com/pages/boc-social）；另有“中国银行人才招聘”微信公众号。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 7,
+      "latest": "2026-12-21"
+    },
+    {
+      "id": "ch30",
+      "name": "中国建设银行招聘网站",
+      "category": "yinhang",
+      "url": "https://job.ccb.com",
+      "note": "官方公告明确为发布招聘公告及相关信息的唯一途径；另有“中国建设银行人才招聘”微信公众号。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 5,
+      "latest": "2026-09-04"
+    },
+    {
+      "id": "ch31",
+      "name": "交通银行人才招聘网站",
+      "category": "yinhang",
+      "url": "https://job.bankcomm.com",
+      "note": "另有“交通银行微招聘”微信公众号。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch32",
+      "name": "中国邮政储蓄银行官网“人才招聘”",
+      "category": "yinhang",
+      "url": "https://www.psbc.com",
+      "note": "网申系统地址每年更换（如2027届校招psbc2027.zhaopin.com），以当期公告为准；另有“邮储银行人才招聘”微信公众号。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 1,
+      "latest": "2026-01-07"
+    },
+    {
+      "id": "ch33",
+      "name": "招商银行招聘网站",
+      "category": "yinhang",
+      "url": "https://career.cmbchina.com",
+      "note": "股份制银行代表；另有“招商银行招聘”微信公众号及手机银行APP招聘模块。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch34",
+      "name": "国家开发银行门户网站",
+      "category": "yinhang",
+      "url": "https://www.cdb.com.cn",
+      "note": "官方公告明确仅通过门户网站、中国公共招聘网和智联招聘发布；网申地址每年更换（如2027届cdb2027.zhaopin.com）。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 1,
+      "latest": "2026-09-11"
+    },
+    {
+      "id": "ch35",
+      "name": "中国农业发展银行官网“招聘公告”",
+      "category": "yinhang",
+      "url": "https://www.adbc.com.cn",
+      "note": "栏目路径：通知公告>招聘公告。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch36",
+      "name": "中国进出口银行官网“人才招聘”",
+      "category": "yinhang",
+      "url": "https://www.eximbank.gov.cn/info/notice/recruit/",
+      "note": "网申通过国聘平台（如2027届eximbank2027.iguopin.com），以当期公告为准。",
+      "has_feed": true,
+      "ok": true,
+      "errors": [],
+      "yearCount": 3,
+      "latest": "2026-10-30"
+    },
+    {
+      "id": "ch37",
+      "name": "盛京银行官网“人才招聘”",
+      "category": "yinhang",
+      "url": "https://www.shengjingbank.com.cn",
+      "note": "辽宁本地法人银行（总部沈阳）；报名系统zhaopin.shengjingbank.com.cn:8080；公告同时在沈阳市国资委网站发布。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    },
+    {
+      "id": "ch38",
+      "name": "大连银行官网“招聘信息”",
+      "category": "yinhang",
+      "url": "https://www.bankofdl.com",
+      "note": "辽宁本地法人银行；网申地址以当期公告为准（如2027届bankofdl.zhaopin.com）。",
+      "has_feed": false,
+      "ok": true,
+      "errors": [],
+      "yearCount": 0,
+      "latest": ""
+    }
+  ],
+  "counts": {
+    "2026": {
+      "total": 307,
+      "byCategory": {
+        "guokao": 2,
+        "shengkao": 8,
+        "shiye": 178,
+        "xds": 1,
+        "teacher": 22,
+        "yiliao": 55,
+        "junren": 8,
+        "guoqi": 58,
+        "yinhang": 17
+      }
+    }
+  },
+  "years": [
+    2026
+  ],
+  "total": 307,
+  "detailErrors": 0,
+  "newThisRun": 15,
+  "okFeeds": 36,
+  "failedFeeds": []
+}

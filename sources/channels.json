@@ -1,0 +1,450 @@
+{
+  "generatedFrom": "辽宁省招聘公告官方发布渠道汇总.xlsx（信息核实日期 2026-12-23）",
+  "categories": [
+    {
+      "key": "guokao",
+      "name": "国考",
+      "seal": "国",
+      "desc": "中央机关及其直属机构考试录用公务员",
+      "color": "#a52f22"
+    },
+    {
+      "key": "shengkao",
+      "name": "省考",
+      "seal": "省",
+      "desc": "辽宁省考试录用公务员",
+      "color": "#8a3b2c"
+    },
+    {
+      "key": "shiye",
+      "name": "事业编",
+      "seal": "事",
+      "desc": "全省事业单位公开招聘",
+      "color": "#235b4b"
+    },
+    {
+      "key": "xds",
+      "name": "选调生",
+      "seal": "选",
+      "desc": "辽宁省选调应届优秀大学毕业生",
+      "color": "#2f4a73"
+    },
+    {
+      "key": "teacher",
+      "name": "教师招聘",
+      "seal": "教",
+      "desc": "中小学、高校、教育厅直属单位教师招聘",
+      "color": "#a6761f"
+    },
+    {
+      "key": "yiliao",
+      "name": "医疗卫生招聘",
+      "seal": "医",
+      "desc": "医院、卫健系统与卫生人才招聘",
+      "color": "#2a6a68"
+    },
+    {
+      "key": "junren",
+      "name": "军队文职",
+      "seal": "军",
+      "desc": "军队文职人员公开招考",
+      "color": "#435a35"
+    },
+    {
+      "key": "guoqi",
+      "name": "国企",
+      "seal": "企",
+      "desc": "中央企业、省属及市属国有企业招聘",
+      "color": "#6b4a34"
+    },
+    {
+      "key": "yinhang",
+      "name": "银行",
+      "seal": "银",
+      "desc": "政策性银行、国有银行、股份制及本地法人银行招聘",
+      "color": "#4b4e72"
+    }
+  ],
+  "channels": [
+    {
+      "id": "ch01",
+      "serial": 1,
+      "category": "guokao",
+      "name": "中央机关及其直属机构考试录用公务员专题网站（国家公务员局）",
+      "url": "http://bm.scs.gov.cn/kl2027",
+      "content": "招考公告、招考简章、报考指南、网上报名、资格审查结果、笔试成绩、调剂与补充录用公告",
+      "note": "专题网址按年度更新（如kl2026→kl2027）。国家公务员局门户www.scs.gov.cn已于2026年8月底下线，公务员工作信息改由中央组织部相关网站发布，考录专题网站不受影响。",
+      "short": "国家公务员局考录专题"
+    },
+    {
+      "id": "ch02",
+      "serial": 2,
+      "category": "guokao",
+      "name": "国考报名确认及准考证打印网址",
+      "url": "http://gwy.cpta.com.cn",
+      "content": "报名确认、缴费、准考证打印",
+      "note": "网址在每年专题网站公告中公布（2027年度公告已确认此网址）。",
+      "short": "国考报名确认系统"
+    },
+    {
+      "id": "ch03",
+      "serial": 3,
+      "category": "guokao",
+      "name": "辽宁人事考试网（国考辽宁考区）",
+      "url": "https://www.lnrsks.com",
+      "content": "国考辽宁考区报名确认须知、考区考务通知",
+      "note": "辽宁考区考务安排由辽宁省人事考试中心发布。",
+      "short": "辽宁人事考试网（国考考区）"
+    },
+    {
+      "id": "ch04",
+      "serial": 4,
+      "category": "shengkao",
+      "name": "辽宁人事考试网",
+      "url": "https://www.lnrsks.com",
+      "content": "省考公告、职位信息表、报考指南、网上报名、笔试成绩、面试/体检/拟录用公告",
+      "note": "主管部门为辽宁省公务员局；每年设考录专题（如/html/2026sgwyzhuanti/）。市以下机关面试公告另在各市相关网站发布。",
+      "short": "辽宁人事考试网"
+    },
+    {
+      "id": "ch05",
+      "serial": 5,
+      "category": "shiye",
+      "name": "辽宁人事考试网",
+      "url": "https://www.lnrsks.com",
+      "content": "全省事业单位集中公开招聘公告及专题（综合管理A/社科专技B/自然科学专技C/中小学教师D/医疗卫生E类）、省直事业单位招聘、拟聘公示",
+      "note": "集中招聘由辽宁省人力资源和社会保障厅组织，每年设招聘专题；省直单位自主招聘公告亦在此发布。",
+      "short": "辽宁人事考试网"
+    },
+    {
+      "id": "ch06",
+      "serial": 6,
+      "category": "shiye",
+      "name": "辽宁省人力资源和社会保障厅",
+      "url": "https://rst.ln.gov.cn",
+      "content": "事业单位招聘政策、公示公告、人事考试相关通知",
+      "note": "省级事业单位人事主管部门。",
+      "short": "辽宁省人社厅"
+    },
+    {
+      "id": "ch07",
+      "serial": 7,
+      "category": "shiye",
+      "name": "沈阳市人力资源和社会保障局",
+      "url": "https://rsj.shenyang.gov.cn",
+      "content": "沈阳市事业单位招录信息（含教师、医疗卫生招聘及拟聘公示）",
+      "note": "栏目路径：政务公开重点工作>就业创业信息>事业单位招录信息。",
+      "short": "沈阳市人社局"
+    },
+    {
+      "id": "ch08",
+      "serial": 8,
+      "category": "shiye",
+      "name": "大连市人力资源和社会保障局",
+      "url": "https://rsj.dl.gov.cn",
+      "content": "大连市事业单位招聘、教育系统招聘公告及拟聘公示",
+      "note": "其他城市（鞍山、抚顺等）公告发布在各市人社局官网，模式与沈阳、大连相同。",
+      "short": "大连市人社局"
+    },
+    {
+      "id": "ch09",
+      "serial": 9,
+      "category": "xds",
+      "name": "辽宁人事考试网（选调生考试专题）",
+      "url": "https://www.lnrsks.com",
+      "content": "选调生公告、报名、考试、体检考察、拟录用人选公示",
+      "note": "由中共辽宁省委组织部组织；2027年度选调公告已于2026-12-23在该网发布，专题按年度更新。",
+      "short": "辽宁人事考试网（选调生）"
+    },
+    {
+      "id": "ch10",
+      "serial": 10,
+      "category": "xds",
+      "name": "高校就业信息网（定向选调/校园招聘），示例：大连理工大学就业信息网",
+      "url": "https://job.dlut.edu.cn",
+      "content": "定向选调生公告、校园招聘公告",
+      "note": "定向选调公告面向特定高校发布，须同时关注目标高校就业信息网及学校党委组织部通知。",
+      "short": "大连理工大学就业网"
+    },
+    {
+      "id": "ch11",
+      "serial": 11,
+      "category": "teacher",
+      "name": "辽宁省教育厅",
+      "url": "https://jyt.ln.gov.cn",
+      "content": "教育部直属师范大学公费师范生招聘通知、就业岗位信息表、笔试成绩及合格线",
+      "note": "省级公费师范生招聘由省教育厅、省人社厅联合组织。",
+      "short": "辽宁省教育厅"
+    },
+    {
+      "id": "ch12",
+      "serial": 12,
+      "category": "teacher",
+      "name": "沈阳市教育局",
+      "url": "https://jyj.shenyang.gov.cn",
+      "content": "沈阳市公开招聘教师公告、资格审查通知",
+      "note": "教师总公告由沈阳市人社局、市教育局、沈阳市考试院三网联合发布。",
+      "short": "沈阳市教育局"
+    },
+    {
+      "id": "ch13",
+      "serial": 13,
+      "category": "teacher",
+      "name": "沈阳市考试院",
+      "url": "https://www.sysksy.cn",
+      "content": "沈阳市教师招聘网上报名、笔试成绩查询",
+      "note": "沈阳市教师招聘指定报名网站。",
+      "short": "沈阳市考试院"
+    },
+    {
+      "id": "ch14",
+      "serial": 14,
+      "category": "teacher",
+      "name": "大连市教育局",
+      "url": "https://edu.dl.gov.cn",
+      "content": "大连市教育系统招聘/选聘公告（通知公告栏目）",
+      "note": "同时在大连市人社局官网rsj.dl.gov.cn发布；其他城市见各市人社局、教育局官网。",
+      "short": "大连市教育局"
+    },
+    {
+      "id": "ch15",
+      "serial": 15,
+      "category": "yiliao",
+      "name": "辽宁省卫生健康委员会",
+      "url": "https://wsjk.ln.gov.cn",
+      "content": "委直属事业单位公开招聘、大学生乡村医生专项计划、笔试通知、拟聘公示",
+      "note": "栏目：辽宁省卫生健康委直属事业单位公开招聘、公示公告。",
+      "short": "辽宁省卫健委"
+    },
+    {
+      "id": "ch16",
+      "serial": 16,
+      "category": "yiliao",
+      "name": "辽宁人事考试网",
+      "url": "https://www.lnrsks.com",
+      "content": "全省事业单位集中招聘中的医疗卫生类（E类）岗位公告、报名、成绩",
+      "note": "与事业单位集中招聘同一渠道；省市医院自主招聘另见各医院官网。",
+      "short": "辽宁人事考试网（医疗）"
+    },
+    {
+      "id": "ch17",
+      "serial": 17,
+      "category": "yiliao",
+      "name": "中国卫生人才网（国家卫生健康委人才交流服务中心）",
+      "url": "https://www.21wecan.com",
+      "content": "国家卫生健康委直属和联系单位公开招聘公告、卫生行业招聘",
+      "note": "委直属单位报名平台：https://socialexam.21wecan.com。",
+      "short": "中国卫生人才网"
+    },
+    {
+      "id": "ch18",
+      "serial": 18,
+      "category": "yiliao",
+      "name": "卫人就业网",
+      "url": "https://www.weirenjob.com",
+      "content": "卫生健康行业线上招聘专场、岗位对接",
+      "note": "国家卫生健康委人才交流服务中心所属线上招聘平台。",
+      "short": "卫人就业网"
+    },
+    {
+      "id": "ch19",
+      "serial": 19,
+      "category": "junren",
+      "name": "军队人才网",
+      "url": "http://www.81rc.mil.cn",
+      "content": "文职人员公开招考公告、报考指南、岗位查询、网上报名、成绩查询、拟录用公示",
+      "note": "中央军委政治工作部组织；官方公告明确的指定信息发布网站。",
+      "short": "军队人才网"
+    },
+    {
+      "id": "ch20",
+      "serial": 20,
+      "category": "junren",
+      "name": "军队人才网（备用域名）",
+      "url": "https://81rc.81.cn",
+      "content": "同上（与www.81rc.mil.cn为同一网站双域名）",
+      "note": "官方公告同时公布两个域名；指定移动端为“中国军号”APP、“八一通”APP。",
+      "short": "军队人才网（备用）"
+    },
+    {
+      "id": "ch21",
+      "serial": 21,
+      "category": "guoqi",
+      "name": "国务院国资委官网“招聘”栏目",
+      "url": "https://www.sasac.gov.cn/n2588035/n2588325/n2588350/index.html",
+      "content": "中央企业校园招聘、社会招聘公告（国家电网、中国一汽、中国诚通等）",
+      "note": "栏目路径：政务公开>人事>招聘；含中央企业校园招聘专题。",
+      "short": "国务院国资委"
+    },
+    {
+      "id": "ch22",
+      "serial": 22,
+      "category": "guoqi",
+      "name": "国聘招聘平台（“国聘行动”官方平台）",
+      "url": "https://www.iguopin.com",
+      "content": "央企、地方国企招聘公告、线上双选会、岗位投递",
+      "note": "国资委、教育部、人社部等七部委支持的国家级就业工程官方招聘平台。",
+      "short": "国聘平台"
+    },
+    {
+      "id": "ch23",
+      "serial": 23,
+      "category": "guoqi",
+      "name": "国资央企招聘平台",
+      "url": "https://cujiuye.iguopin.com",
+      "content": "央企及地方国企岗位专区、校园招聘、扩岗增招专项行动",
+      "note": "国聘旗下国资央企招聘专区。",
+      "short": "国资央企招聘平台"
+    },
+    {
+      "id": "ch24",
+      "serial": 24,
+      "category": "guoqi",
+      "name": "辽宁省国资委“招聘”栏目",
+      "url": "https://gzw.ln.gov.cn/xxgk/rs/zp/",
+      "content": "辽宁省属国企招聘公告（辽水集团、能源控股集团、辽渔集团、文体旅集团等）",
+      "note": "栏目路径：人事>招聘；省属国企招聘省级统一发布渠道。",
+      "short": "辽宁省国资委"
+    },
+    {
+      "id": "ch25",
+      "serial": 25,
+      "category": "guoqi",
+      "name": "沈阳市国资委",
+      "url": "https://gzw.shenyang.gov.cn",
+      "content": "沈阳市属国企招聘公告（如盛京银行）",
+      "note": "通知公告栏目发布市属国企招聘及公示。",
+      "short": "沈阳市国资委"
+    },
+    {
+      "id": "ch26",
+      "serial": 26,
+      "category": "guoqi",
+      "name": "中国公共招聘网（人力资源和社会保障部）",
+      "url": "https://job.mohrss.gov.cn",
+      "content": "企业招聘公告汇总（含农业银行、国家开发银行等央企国企）",
+      "note": "人社部公共招聘服务平台；具体企业招聘亦在其官网及官方公众号发布。",
+      "short": "中国公共招聘网"
+    },
+    {
+      "id": "ch27",
+      "serial": 27,
+      "category": "yinhang",
+      "name": "中国工商银行人才招聘网站",
+      "url": "https://job.icbc.com.cn",
+      "content": "校园招聘、社会招聘公告、网上报名",
+      "note": "官方公告明确的人才招聘官方网站；另有“中国工商银行人才招聘”微信公众号。",
+      "short": "工商银行人才招聘"
+    },
+    {
+      "id": "ch28",
+      "serial": 28,
+      "category": "yinhang",
+      "name": "中国农业银行招聘网站",
+      "url": "https://career.abchina.com.cn",
+      "content": "校园招聘、社会招聘公告、网上报名",
+      "note": "官方公告明确的唯一官方渠道（另有“中国农业银行人才招聘”微信公众号），无内推。",
+      "short": "农业银行人才招聘"
+    },
+    {
+      "id": "ch29",
+      "serial": 29,
+      "category": "yinhang",
+      "name": "中国银行官网“招聘信息”栏目",
+      "url": "https://www.boc.cn",
+      "content": "校园招聘、社会招聘公告",
+      "note": "网申系统地址以当期公告为准（如2026年社招系统chrcmp.chinahr.com/pages/boc-social）；另有“中国银行人才招聘”微信公众号。",
+      "short": "中国银行招聘"
+    },
+    {
+      "id": "ch30",
+      "serial": 30,
+      "category": "yinhang",
+      "name": "中国建设银行招聘网站",
+      "url": "https://job.ccb.com",
+      "content": "校园招聘、社会招聘公告、网上报名",
+      "note": "官方公告明确为发布招聘公告及相关信息的唯一途径；另有“中国建设银行人才招聘”微信公众号。",
+      "short": "建设银行人才招聘"
+    },
+    {
+      "id": "ch31",
+      "serial": 31,
+      "category": "yinhang",
+      "name": "交通银行人才招聘网站",
+      "url": "https://job.bankcomm.com",
+      "content": "校园招聘、社会招聘公告、网上报名",
+      "note": "另有“交通银行微招聘”微信公众号。",
+      "short": "交通银行人才招聘"
+    },
+    {
+      "id": "ch32",
+      "serial": 32,
+      "category": "yinhang",
+      "name": "中国邮政储蓄银行官网“人才招聘”",
+      "url": "https://www.psbc.com",
+      "content": "校园招聘、社会招聘公告（总行及各省分行）",
+      "note": "网申系统地址每年更换（如2027届校招psbc2027.zhaopin.com），以当期公告为准；另有“邮储银行人才招聘”微信公众号。",
+      "short": "邮储银行人才招聘"
+    },
+    {
+      "id": "ch33",
+      "serial": 33,
+      "category": "yinhang",
+      "name": "招商银行招聘网站",
+      "url": "https://career.cmbchina.com",
+      "content": "校园招聘、社会招聘、实习生招聘公告",
+      "note": "股份制银行代表；另有“招商银行招聘”微信公众号及手机银行APP招聘模块。",
+      "short": "招商银行招聘"
+    },
+    {
+      "id": "ch34",
+      "serial": 34,
+      "category": "yinhang",
+      "name": "国家开发银行门户网站",
+      "url": "https://www.cdb.com.cn",
+      "content": "校园招聘、社会招聘公告",
+      "note": "官方公告明确仅通过门户网站、中国公共招聘网和智联招聘发布；网申地址每年更换（如2027届cdb2027.zhaopin.com）。",
+      "short": "国家开发银行"
+    },
+    {
+      "id": "ch35",
+      "serial": 35,
+      "category": "yinhang",
+      "name": "中国农业发展银行官网“招聘公告”",
+      "url": "https://www.adbc.com.cn",
+      "content": "校园招聘、社会招聘公告、拟招录人员公示",
+      "note": "栏目路径：通知公告>招聘公告。",
+      "short": "农业发展银行"
+    },
+    {
+      "id": "ch36",
+      "serial": 36,
+      "category": "yinhang",
+      "name": "中国进出口银行官网“人才招聘”",
+      "url": "https://www.eximbank.gov.cn/info/notice/recruit/",
+      "content": "校园招聘、社会招聘公告",
+      "note": "网申通过国聘平台（如2027届eximbank2027.iguopin.com），以当期公告为准。",
+      "short": "进出口银行"
+    },
+    {
+      "id": "ch37",
+      "serial": 37,
+      "category": "yinhang",
+      "name": "盛京银行官网“人才招聘”",
+      "url": "https://www.shengjingbank.com.cn",
+      "content": "校园招聘、社会招聘公告",
+      "note": "辽宁本地法人银行（总部沈阳）；报名系统zhaopin.shengjingbank.com.cn:8080；公告同时在沈阳市国资委网站发布。",
+      "short": "盛京银行"
+    },
+    {
+      "id": "ch38",
+      "serial": 38,
+      "category": "yinhang",
+      "name": "大连银行官网“招聘信息”",
+      "url": "https://www.bankofdl.com",
+      "content": "校园招聘、社会招聘公告",
+      "note": "辽宁本地法人银行；网申地址以当期公告为准（如2027届bankofdl.zhaopin.com）。",
+      "short": "大连银行"
+    }
+  ]
+}

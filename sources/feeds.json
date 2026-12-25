@@ -1,0 +1,349 @@
+[
+  {
+    "channel": "ch01",
+    "parser": "scs",
+    "category": "guokao",
+    "url": "http://bm.scs.gov.cn/kl2027",
+    "note": "国家公务员局考录专题 JSON 接口",
+    "include": "考试录用公务员.*(公告|简章|指南)|调剂.*公告|补录.*公告|补充录用.*公告",
+    "exclude": "今日举行|顺利|结束|展开|新闻|视频|图解|大纲|咨询电话|准考证|报名确认|资格审查|报名开始|报名入口"
+  },
+  {
+    "channel": "ch03",
+    "parser": "lnrsks",
+    "category": "guokao",
+    "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
+    "include": "中央机关|国考|辽宁考区",
+    "exclude": "成绩|面试|体检|公示|拟录|名单|准考证|报名确认|打印|缴费|咨询电话|笔试|考察|调剂|补录|入口",
+    "max_pages": 30
+  },
+  {
+    "channel": "ch04",
+    "parser": "lnrsks",
+    "category": "shengkao",
+    "url": "https://www.lnrsks.com/html/gwy_zhaokaogonggao/",
+    "include": "公务员|省考",
+    "exclude": "选调|成绩|面试|笔试|体检|考察|资格审查|体能测评|公示|拟录|名单|准考证|报名确认|缴费|打印|调剂|补录|入口",
+    "max_pages": 30
+  },
+  {
+    "channel": "ch04",
+    "parser": "lnrsks",
+    "category": "shengkao",
+    "url": "https://www.lnrsks.com/html/gwy_zhongyaotongzhi/",
+    "include": "公务员|省考",
+    "exclude": "选调|成绩|面试|笔试|体检|考察|资格审查|体能测评|公示|拟录|名单|准考证|报名确认|缴费|打印|调剂|补录|入口",
+    "max_pages": 20
+  },
+  {
+    "channel": "ch04",
+    "parser": "lnrsks",
+    "category": "shengkao",
+    "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
+    "include": "省考|公务员",
+    "exclude": "选调|成绩|面试|笔试|体检|考察|资格审查|体能测评|公示|拟录|名单|准考证|报名确认|缴费|打印|调剂|补录|入口",
+    "max_pages": 30
+  },
+  {
+    "channel": "ch05",
+    "parser": "lnrsks",
+    "category": "shiye",
+    "url": "https://www.lnrsks.com/html/sydw_zhaopingonggao/",
+    "include": "招聘|招录|选聘|引进",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "extra": {
+      "teacher": "教师|中小学|学校|教育局|师范|幼儿园",
+      "yiliao": "医院|医疗|卫生|医学|疾控|卫健|村医|护理|药学"
+    },
+    "max_pages": 40
+  },
+  {
+    "channel": "ch05",
+    "parser": "lnrsks",
+    "category": "shiye",
+    "url": "https://www.lnrsks.com/html/sydw_zhongyaotongzhi/",
+    "include": "招聘",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "extra": {
+      "teacher": "教师|中小学|学校|教育局|师范|幼儿园",
+      "yiliao": "医院|医疗|卫生|医学|疾控|卫健|村医|护理|药学"
+    },
+    "max_pages": 20
+  },
+  {
+    "channel": "ch06",
+    "parser": "generic",
+    "category": "shiye",
+    "url": "https://rst.ln.gov.cn/rst/zxzx/gsgg/index.shtml",
+    "include": "招聘|选聘|招录",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "max_pages": 20
+  },
+  {
+    "channel": "ch07",
+    "parser": "generic",
+    "category": "shiye",
+    "url": "https://rsj.shenyang.gov.cn/zwgkzdgz/jycyxx/sydwzlxx/",
+    "include": "招聘|招录|选聘|选调|引进",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "extra": {
+      "teacher": "教师|中小学|学校|教育局|师范|幼儿园",
+      "yiliao": "医院|医疗|卫生|医学|疾控|卫健"
+    },
+    "max_pages": 4,
+    "pagination": "index_html"
+  },
+  {
+    "channel": "ch09",
+    "parser": "lnrsks",
+    "category": "xds",
+    "url": "https://www.lnrsks.com/html/gwy_zhaokaogonggao/",
+    "include": "选调",
+    "exclude": "专题|成绩|面试|笔试|体检|考察|资格审查|公示|拟录|名单|准考证|报名确认|缴费|打印|入口",
+    "max_pages": 20
+  },
+  {
+    "channel": "ch09",
+    "parser": "lnrsks",
+    "category": "xds",
+    "url": "https://www.lnrsks.com/html/kaoshitongzhi/",
+    "include": "选调",
+    "exclude": "专题|成绩|面试|笔试|体检|考察|资格审查|公示|拟录|名单|准考证|报名确认|缴费|打印|入口",
+    "max_pages": 20
+  },
+  {
+    "channel": "ch11",
+    "parser": "generic",
+    "category": "teacher",
+    "url": "https://jyt.ln.gov.cn/jyt/gk/zxtz/index.shtml",
+    "include": "招聘|公费师范生",
+    "exclude": "培训|比赛|评审|项目|立项|评选|大赛|课题|公示",
+    "max_pages": 6,
+    "pagination": "index_html"
+  },
+  {
+    "channel": "ch11",
+    "parser": "generic",
+    "category": "teacher",
+    "url": "https://jyt.ln.gov.cn/jyt/gk/gsgg/index.shtml",
+    "include": "招聘",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "max_pages": 4,
+    "pagination": "index_html"
+  },
+  {
+    "channel": "ch12",
+    "parser": "generic",
+    "category": "teacher",
+    "url": "https://jyj.shenyang.gov.cn/tzgg/",
+    "include": "招聘|教师",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "max_pages": 6,
+    "pagination": "index_html"
+  },
+  {
+    "channel": "ch13",
+    "parser": "generic",
+    "category": "teacher",
+    "url": "https://www.sysksy.cn/ksdt/sydwzpks/tzgg/",
+    "include": "教师",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "max_pages": 4,
+    "pagination": "index_html"
+  },
+  {
+    "channel": "ch13",
+    "parser": "generic",
+    "category": "teacher",
+    "url": "https://www.sysksy.cn/ksdt/ksdt/",
+    "include": "教师",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "max_pages": 4,
+    "pagination": "index_html"
+  },
+  {
+    "channel": "ch14",
+    "parser": "generic",
+    "category": "teacher",
+    "url": "https://edu.dl.gov.cn/col/col2840/index.html",
+    "include": "招聘|选聘",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "max_pages": 25
+  },
+  {
+    "channel": "ch15",
+    "parser": "generic",
+    "category": "yiliao",
+    "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/tzgg/index.shtml",
+    "include": "招聘|乡村医生|委直属",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "max_pages": 25
+  },
+  {
+    "channel": "ch15",
+    "parser": "generic",
+    "category": "yiliao",
+    "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/index.shtml",
+    "include": "招聘|乡村医生|委直属",
+    "exclude": "拟聘|公示|成绩|面试|体检|考察|名单|补录",
+    "max_pages": 1
+  },
+  {
+    "channel": "ch16",
+    "parser": "lnrsks",
+    "category": "yiliao",
+    "url": "https://www.lnrsks.com/html/sydw_zhaopingonggao/",
+    "include": "医院|医疗|卫生|医学|疾控|卫健|村医|护理|药学",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "max_pages": 30
+  },
+  {
+    "channel": "ch16",
+    "parser": "lnrsks",
+    "category": "yiliao",
+    "url": "https://www.lnrsks.com/html/sydw_zhongyaotongzhi/",
+    "include": "医院|医疗|卫生|医学|疾控|卫健|村医|护理|药学",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "max_pages": 20
+  },
+  {
+    "channel": "ch17",
+    "parser": "generic",
+    "category": "yiliao",
+    "url": "https://www.21wecan.com/wsrcw/wzzp/rczp.shtml",
+    "include": "公开招聘|招聘公告|招聘通知|招聘启事|招聘简章",
+    "exclude": "操作指导|提示|须知|成绩|面试|笔试|公示|拟聘|名单|考察|体检|求职招聘|招聘及其他类型考试|委直属和联系单位招聘|各省委托招聘|其他招聘",
+    "max_pages": 20,
+    "date_from_detail": true
+  },
+  {
+    "channel": "ch18",
+    "parser": "generic",
+    "category": "yiliao",
+    "url": "https://www.weirenjob.com/zczx/zpgg/",
+    "include": "招聘",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "max_pages": 25
+  },
+  {
+    "channel": "ch19",
+    "parser": "generic",
+    "category": "junren",
+    "url": "http://81rc.81.cn/sy/tzgg_210284/",
+    "include": "文职|招考|招聘|引进",
+    "exclude": "公示|名单|展开|顺利|提示",
+    "max_pages": 15
+  },
+  {
+    "channel": "ch19",
+    "parser": "generic",
+    "category": "junren",
+    "url": "http://81rc.81.cn/sy/gzdt_210283/",
+    "include": "文职",
+    "exclude": "公示|名单|录用|面试|顺利|展开|提示|体检|考察",
+    "max_pages": 25
+  },
+  {
+    "channel": "ch21",
+    "parser": "generic",
+    "category": "guoqi",
+    "url": "http://www.sasac.gov.cn/n2588035/n2588325/n2588350/index.html",
+    "include": "招聘",
+    "exclude": "公示|名单|成绩|面试|笔试",
+    "max_pages": 25
+  },
+  {
+    "channel": "ch24",
+    "parser": "generic",
+    "category": "guoqi",
+    "url": "https://gzw.ln.gov.cn/gzw/xxgk/rs/zp/index.shtml",
+    "include": "招聘|选聘",
+    "exclude": "公示|名单",
+    "max_pages": 20,
+    "detail": "wechat"
+  },
+  {
+    "channel": "ch25",
+    "parser": "generic",
+    "category": "guoqi",
+    "url": "https://gzw.shenyang.gov.cn/tzgg/",
+    "include": "招聘|选聘",
+    "exclude": "拟聘|拟录用|录用对象|录用人员|人选|成绩|面试|笔试|体检|考察|资格审查|资格复审|递补|取消|削减|核减|调整|名单|公示|温馨提示|提醒|考场|准考证|报名确认|缴费|打印|查询|大纲|违纪|违规|考试安排|工作全面展开|顺利结束|专题|采购|招标|中标|成交|培训|研修|会议|座谈会|论坛|评选|比赛|大赛|课题|立项|评审|统计|申报|补贴|社保|工资|退休|劳动能力|工伤|仲裁|监察|调研|招聘会",
+    "max_pages": 15
+  },
+  {
+    "channel": "ch26",
+    "parser": "generic",
+    "category": "guoqi",
+    "url": "http://job.mohrss.gov.cn/zdqyzpxx/index.jhtml",
+    "include": "招聘",
+    "exclude": "公示|名单",
+    "max_pages": 20,
+    "extra": {
+      "yinhang": "银行|工行|农行|建行|中行|交行|邮储|招商银行|盛京银行|大连银行|农商行|信用社"
+    }
+  },
+  {
+    "channel": "ch29",
+    "parser": "generic",
+    "category": "yinhang",
+    "url": "https://www.boc.cn/aboutboc/bi4/",
+    "include": "招聘|招收",
+    "exclude": "公示|名单|拟接收|拟录",
+    "max_pages": 20
+  },
+  {
+    "channel": "ch32",
+    "parser": "generic",
+    "category": "yinhang",
+    "url": "http://www.psbc.com/cn/gyyc/rczp/qtzp/",
+    "include": "招聘",
+    "exclude": "公示|名单",
+    "max_pages": 15
+  },
+  {
+    "channel": "ch34",
+    "parser": "generic",
+    "category": "yinhang",
+    "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
+    "include": "招聘",
+    "exclude": "公示|名单",
+    "max_pages": 20
+  },
+  {
+    "channel": "ch35",
+    "parser": "generic",
+    "category": "yinhang",
+    "url": "https://www.adbc.com.cn/n354735/n355043/index.html",
+    "include": "招聘",
+    "exclude": "公示|名单|拟招录",
+    "max_pages": 20
+  },
+  {
+    "channel": "ch36",
+    "parser": "generic",
+    "category": "yinhang",
+    "url": "https://www.eximbank.gov.cn/cexim/xwzx/tzgg/rczp/index.html",
+    "include": "招聘",
+    "exclude": "公示|名单",
+    "max_pages": 20
+  },
+  {
+    "channel": "ch14",
+    "parser": "generic",
+    "category": "teacher",
+    "url": "https://edu.dl.gov.cn/",
+    "include": "招聘|选聘",
+    "exclude": "拟聘|公示|成绩|面试|体检|考察|名单|培训|会议|比赛|评选|大赛",
+    "max_pages": 1
+  },
+  {
+    "channel": "ch30",
+    "parser": "ccb",
+    "category": "yinhang",
+    "url": "http://job1.ccb.com/tran/WCCMainPlatV5?CCB_IBSVersion=V5&SERVLET_NAME=WCCMainPlatV5&TXCODE=NHR105&isAjaxRequest=true&isHomePageDisplay=1&isImpAnno=1",
+    "include": "招聘",
+    "exclude": "预约|打印|准考证|统一考试|笔试|面试|体检|签约|公示|名单",
+    "max_pages": 1
+  }
+]

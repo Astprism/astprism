@@ -1,0 +1,71 @@
+name: 每日更新公告并部署
+
+on:
+  schedule:
+    # 北京时间 08:30（UTC 00:30）与 13:00（UTC 05:00）
+    # GitHub Actions 的 cron 使用 UTC，可能因平台排队晚几分钟启动。
+    - cron: "30 0 * * *"
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "liaowang-pages"
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 安装解析依赖
+        run: pip install -r requirements.txt
+
+      - name: 抓取公告、整理关键信息
+        run: python -m collector.collect
+
+      - name: 提交数据快照
+        run: |
+          git config user.name "liaowang-bot"
+          git config user.email "liaowang-bot@users.noreply.github.com"
+          git add data web/data
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh announcements $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')"
+            git push
+          else
+            echo "No data changes."
+          fi
+
+      - name: 配置 Pages
+        uses: actions/configure-pages@v5
+
+      - name: 打包静态站点
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: 部署到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
