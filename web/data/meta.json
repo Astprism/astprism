@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26 09:41:16",
-  "generatedAtUtc": "2026-12-26T01:35:27Z",
+  "generatedAt": "2026-12-26 13:41:48",
+  "generatedAtUtc": "2026-12-26T05:37:47Z",
   "year": 2026,
   "today": "2026-12-26",
   "schedule": [
@@ -111,19 +111,19 @@
     {
       "channel": "ch11",
       "url": "https://jyt.ln.gov.cn/jyt/gk/gsgg/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-      "pages": 1,
+      "ok": true,
+      "error": "",
+      "pages": 2,
       "found": 0,
       "category": "teacher"
     },
     {
       "channel": "ch11",
       "url": "https://jyt.ln.gov.cn/jyt/gk/zxtz/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-      "pages": 1,
-      "found": 0,
+      "ok": true,
+      "error": "",
+      "pages": 2,
+      "found": 1,
       "category": "teacher"
     },
     {
@@ -174,8 +174,8 @@
     {
       "channel": "ch15",
       "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "ok": true,
+      "error": "",
       "pages": 1,
       "found": 0,
       "category": "yiliao"
@@ -183,8 +183,8 @@
     {
       "channel": "ch15",
       "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/tzgg/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "ok": true,
+      "error": "",
       "pages": 1,
       "found": 0,
       "category": "yiliao"
@@ -476,11 +476,8 @@
       "url": "https://jyt.ln.gov.cn",
       "note": "省级公费师范生招聘由省教育厅、省人社厅联合组织。",
       "has_feed": true,
-      "ok": false,
-      "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
-      ],
+      "ok": true,
+      "errors": [],
       "yearCount": 1,
       "latest": "2026-12-08"
     },
@@ -530,11 +527,8 @@
       "url": "https://wsjk.ln.gov.cn",
       "note": "栏目：辽宁省卫生健康委直属事业单位公开招聘、公示公告。",
       "has_feed": true,
-      "ok": false,
-      "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
-      ],
+      "ok": true,
+      "errors": [],
       "yearCount": 0,
       "latest": ""
     },
@@ -846,7 +840,7 @@
   "total": 307,
   "detailErrors": 0,
   "newThisRun": 5,
-  "okFeeds": 16,
+  "okFeeds": 20,
   "failedFeeds": [
     {
       "channel": "ch03",
@@ -930,24 +924,6 @@
       "category": "xds"
     },
     {
-      "channel": "ch11",
-      "url": "https://jyt.ln.gov.cn/jyt/gk/gsgg/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-      "pages": 1,
-      "found": 0,
-      "category": "teacher"
-    },
-    {
-      "channel": "ch11",
-      "url": "https://jyt.ln.gov.cn/jyt/gk/zxtz/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-      "pages": 1,
-      "found": 0,
-      "category": "teacher"
-    },
-    {
       "channel": "ch14",
       "url": "https://edu.dl.gov.cn/",
       "ok": false,
@@ -964,24 +940,6 @@
       "pages": 1,
       "found": 0,
       "category": "teacher"
-    },
-    {
-      "channel": "ch15",
-      "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-      "pages": 1,
-      "found": 0,
-      "category": "yiliao"
-    },
-    {
-      "channel": "ch15",
-      "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/tzgg/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-      "pages": 1,
-      "found": 0,
-      "category": "yiliao"
     },
     {
       "channel": "ch16",
