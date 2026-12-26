@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25 15:59:42",
-  "generatedAtUtc": "2026-12-25T07:56:09Z",
+  "generatedAt": "2026-12-26 09:41:16",
+  "generatedAtUtc": "2026-12-26T01:35:27Z",
   "year": 2026,
-  "today": "2026-12-25",
+  "today": "2026-12-26",
   "schedule": [
     "08:30",
     "13:00"
@@ -75,10 +75,10 @@
     {
       "channel": "ch06",
       "url": "https://rst.ln.gov.cn/rst/zxzx/gsgg/index.shtml",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
       "pages": 1,
-      "found": 1,
+      "found": 0,
       "category": "shiye"
     },
     {
@@ -111,19 +111,19 @@
     {
       "channel": "ch11",
       "url": "https://jyt.ln.gov.cn/jyt/gk/gsgg/index.shtml",
-      "ok": true,
-      "error": "",
-      "pages": 2,
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "pages": 1,
       "found": 0,
       "category": "teacher"
     },
     {
       "channel": "ch11",
       "url": "https://jyt.ln.gov.cn/jyt/gk/zxtz/index.shtml",
-      "ok": true,
-      "error": "",
-      "pages": 2,
-      "found": 1,
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "pages": 1,
+      "found": 0,
       "category": "teacher"
     },
     {
@@ -174,8 +174,8 @@
     {
       "channel": "ch15",
       "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/index.shtml",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
       "pages": 1,
       "found": 0,
       "category": "yiliao"
@@ -183,8 +183,8 @@
     {
       "channel": "ch15",
       "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/tzgg/index.shtml",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
       "pages": 1,
       "found": 0,
       "category": "yiliao"
@@ -255,10 +255,10 @@
     {
       "channel": "ch24",
       "url": "https://gzw.ln.gov.cn/gzw/xxgk/rs/zp/index.shtml",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
       "pages": 1,
-      "found": 15,
+      "found": 0,
       "category": "guoqi"
     },
     {
@@ -309,10 +309,10 @@
     {
       "channel": "ch34",
       "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
-      "ok": false,
-      "error": "HTTP 412",
+      "ok": true,
+      "error": "",
       "pages": 1,
-      "found": 0,
+      "found": 1,
       "category": "yinhang"
     },
     {
@@ -411,8 +411,10 @@
       "url": "https://rst.ln.gov.cn",
       "note": "省级事业单位人事主管部门。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      ],
       "yearCount": 1,
       "latest": "2026-10-29"
     },
@@ -474,8 +476,11 @@
       "url": "https://jyt.ln.gov.cn",
       "note": "省级公费师范生招聘由省教育厅、省人社厅联合组织。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      ],
       "yearCount": 1,
       "latest": "2026-12-08"
     },
@@ -525,8 +530,11 @@
       "url": "https://wsjk.ln.gov.cn",
       "note": "栏目：辽宁省卫生健康委直属事业单位公开招聘、公示公告。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      ],
       "yearCount": 0,
       "latest": ""
     },
@@ -640,8 +648,10 @@
       "url": "https://gzw.ln.gov.cn/xxgk/rs/zp/",
       "note": "栏目路径：人事>招聘；省属国企招聘省级统一发布渠道。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      ],
       "yearCount": 15,
       "latest": "2026-12-15"
     },
@@ -760,10 +770,8 @@
       "url": "https://www.cdb.com.cn",
       "note": "官方公告明确仅通过门户网站、中国公共招聘网和智联招聘发布；网申地址每年更换（如2027届cdb2027.zhaopin.com）。",
       "has_feed": true,
-      "ok": false,
-      "errors": [
-        "HTTP 412"
-      ],
+      "ok": true,
+      "errors": [],
       "yearCount": 1,
       "latest": "2026-09-11"
     },
@@ -838,7 +846,7 @@
   "total": 307,
   "detailErrors": 0,
   "newThisRun": 5,
-  "okFeeds": 21,
+  "okFeeds": 16,
   "failedFeeds": [
     {
       "channel": "ch03",
@@ -895,6 +903,15 @@
       "category": "shiye"
     },
     {
+      "channel": "ch06",
+      "url": "https://rst.ln.gov.cn/rst/zxzx/gsgg/index.shtml",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "pages": 1,
+      "found": 0,
+      "category": "shiye"
+    },
+    {
       "channel": "ch09",
       "url": "https://www.lnrsks.com/html/gwy_zhaokaogonggao/",
       "ok": false,
@@ -913,6 +930,24 @@
       "category": "xds"
     },
     {
+      "channel": "ch11",
+      "url": "https://jyt.ln.gov.cn/jyt/gk/gsgg/index.shtml",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "pages": 1,
+      "found": 0,
+      "category": "teacher"
+    },
+    {
+      "channel": "ch11",
+      "url": "https://jyt.ln.gov.cn/jyt/gk/zxtz/index.shtml",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "pages": 1,
+      "found": 0,
+      "category": "teacher"
+    },
+    {
       "channel": "ch14",
       "url": "https://edu.dl.gov.cn/",
       "ok": false,
@@ -929,6 +964,24 @@
       "pages": 1,
       "found": 0,
       "category": "teacher"
+    },
+    {
+      "channel": "ch15",
+      "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/index.shtml",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "pages": 1,
+      "found": 0,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch15",
+      "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/tzgg/index.shtml",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "pages": 1,
+      "found": 0,
+      "category": "yiliao"
     },
     {
       "channel": "ch16",
@@ -967,13 +1020,13 @@
       "category": "yiliao"
     },
     {
-      "channel": "ch34",
-      "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
+      "channel": "ch24",
+      "url": "https://gzw.ln.gov.cn/gzw/xxgk/rs/zp/index.shtml",
       "ok": false,
-      "error": "HTTP 412",
+      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
       "pages": 1,
       "found": 0,
-      "category": "yinhang"
+      "category": "guoqi"
     }
   ]
 }
