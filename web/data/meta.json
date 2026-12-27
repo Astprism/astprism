@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26 13:41:48",
-  "generatedAtUtc": "2026-12-26T05:37:47Z",
+  "generatedAt": "2026-12-27 09:38:35",
+  "generatedAtUtc": "2026-12-27T01:35:09Z",
   "year": 2026,
-  "today": "2026-12-26",
+  "today": "2026-12-27",
   "schedule": [
     "08:30",
     "13:00"
@@ -75,10 +75,10 @@
     {
       "channel": "ch06",
       "url": "https://rst.ln.gov.cn/rst/zxzx/gsgg/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "ok": true,
+      "error": "",
       "pages": 1,
-      "found": 0,
+      "found": 1,
       "category": "shiye"
     },
     {
@@ -255,10 +255,10 @@
     {
       "channel": "ch24",
       "url": "https://gzw.ln.gov.cn/gzw/xxgk/rs/zp/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "ok": true,
+      "error": "",
       "pages": 1,
-      "found": 0,
+      "found": 15,
       "category": "guoqi"
     },
     {
@@ -411,10 +411,8 @@
       "url": "https://rst.ln.gov.cn",
       "note": "省级事业单位人事主管部门。",
       "has_feed": true,
-      "ok": false,
-      "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
-      ],
+      "ok": true,
+      "errors": [],
       "yearCount": 1,
       "latest": "2026-10-29"
     },
@@ -642,10 +640,8 @@
       "url": "https://gzw.ln.gov.cn/xxgk/rs/zp/",
       "note": "栏目路径：人事>招聘；省属国企招聘省级统一发布渠道。",
       "has_feed": true,
-      "ok": false,
-      "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
-      ],
+      "ok": true,
+      "errors": [],
       "yearCount": 15,
       "latest": "2026-12-15"
     },
@@ -840,7 +836,7 @@
   "total": 307,
   "detailErrors": 0,
   "newThisRun": 5,
-  "okFeeds": 20,
+  "okFeeds": 22,
   "failedFeeds": [
     {
       "channel": "ch03",
@@ -893,15 +889,6 @@
       "ok": false,
       "error": "URLError: <urlopen error timed out>",
       "pages": 0,
-      "found": 0,
-      "category": "shiye"
-    },
-    {
-      "channel": "ch06",
-      "url": "https://rst.ln.gov.cn/rst/zxzx/gsgg/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-      "pages": 1,
       "found": 0,
       "category": "shiye"
     },
@@ -976,15 +963,6 @@
       "pages": 1,
       "found": 0,
       "category": "yiliao"
-    },
-    {
-      "channel": "ch24",
-      "url": "https://gzw.ln.gov.cn/gzw/xxgk/rs/zp/index.shtml",
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-      "pages": 1,
-      "found": 0,
-      "category": "guoqi"
     }
   ]
 }
