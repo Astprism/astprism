@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27 13:43:49",
-  "generatedAtUtc": "2026-12-27T05:40:08Z",
+  "generatedAt": "2026-12-28 09:51:40",
+  "generatedAtUtc": "2026-12-28T01:45:41Z",
   "year": 2026,
-  "today": "2026-12-27",
+  "today": "2026-12-28",
   "schedule": [
     "08:30",
     "13:00"
@@ -228,19 +228,19 @@
     {
       "channel": "ch19",
       "url": "http://81rc.81.cn/sy/gzdt_210283/",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "pages": 1,
-      "found": 7,
+      "found": 0,
       "category": "junren"
     },
     {
       "channel": "ch19",
       "url": "http://81rc.81.cn/sy/tzgg_210284/",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "pages": 1,
-      "found": 3,
+      "found": 0,
       "category": "junren"
     },
     {
@@ -580,8 +580,11 @@
       "url": "http://www.81rc.mil.cn",
       "note": "中央军委政治工作部组织；官方公告明确的指定信息发布网站。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      ],
       "yearCount": 8,
       "latest": "2026-12-08"
     },
@@ -835,8 +838,8 @@
   ],
   "total": 307,
   "detailErrors": 0,
-  "newThisRun": 5,
-  "okFeeds": 22,
+  "newThisRun": 3,
+  "okFeeds": 20,
   "failedFeeds": [
     {
       "channel": "ch03",
@@ -963,6 +966,24 @@
       "pages": 1,
       "found": 0,
       "category": "yiliao"
+    },
+    {
+      "channel": "ch19",
+      "url": "http://81rc.81.cn/sy/gzdt_210283/",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "pages": 1,
+      "found": 0,
+      "category": "junren"
+    },
+    {
+      "channel": "ch19",
+      "url": "http://81rc.81.cn/sy/tzgg_210284/",
+      "ok": false,
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "pages": 1,
+      "found": 0,
+      "category": "junren"
     }
   ]
 }
