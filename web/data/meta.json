@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30 09:43:05",
-  "generatedAtUtc": "2026-12-30T01:39:38Z",
+  "generatedAt": "2026-12-30 13:53:13",
+  "generatedAtUtc": "2026-12-30T05:49:00Z",
   "year": 2026,
   "today": "2026-12-30",
   "schedule": [
@@ -157,7 +157,7 @@
       "channel": "ch14",
       "url": "https://edu.dl.gov.cn/",
       "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "pages": 1,
       "found": 0,
       "category": "teacher"
@@ -166,7 +166,7 @@
       "channel": "ch14",
       "url": "https://edu.dl.gov.cn/col/col2840/index.html",
       "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "pages": 1,
       "found": 0,
       "category": "teacher"
@@ -512,8 +512,8 @@
       "has_feed": true,
       "ok": false,
       "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+        "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "URLError: <urlopen error [Errno 101] Network is unreachable>"
       ],
       "yearCount": 3,
       "latest": "2026-12-18"
@@ -667,7 +667,7 @@
       "ok": true,
       "errors": [],
       "yearCount": 20,
-      "latest": "2026-12-24"
+      "latest": "2026-12-30"
     },
     {
       "id": "ch27",
@@ -818,7 +818,7 @@
   ],
   "counts": {
     "2026": {
-      "total": 308,
+      "total": 309,
       "byCategory": {
         "guokao": 2,
         "shengkao": 8,
@@ -827,7 +827,7 @@
         "teacher": 22,
         "yiliao": 55,
         "junren": 8,
-        "guoqi": 59,
+        "guoqi": 60,
         "yinhang": 17
       }
     }
@@ -835,9 +835,9 @@
   "years": [
     2026
   ],
-  "total": 308,
+  "total": 309,
   "detailErrors": 0,
-  "newThisRun": 7,
+  "newThisRun": 5,
   "okFeeds": 21,
   "failedFeeds": [
     {
@@ -916,7 +916,7 @@
       "channel": "ch14",
       "url": "https://edu.dl.gov.cn/",
       "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "pages": 1,
       "found": 0,
       "category": "teacher"
@@ -925,7 +925,7 @@
       "channel": "ch14",
       "url": "https://edu.dl.gov.cn/col/col2840/index.html",
       "ok": false,
-      "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
       "pages": 1,
       "found": 0,
       "category": "teacher"
