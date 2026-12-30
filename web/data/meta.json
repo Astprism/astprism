@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29 14:25:20",
-  "generatedAtUtc": "2026-12-29T06:21:46Z",
+  "generatedAt": "2026-12-30 09:43:05",
+  "generatedAtUtc": "2026-12-30T01:39:38Z",
   "year": 2026,
-  "today": "2026-12-29",
+  "today": "2026-12-30",
   "schedule": [
     "08:30",
     "13:00"
@@ -249,7 +249,7 @@
       "ok": true,
       "error": "",
       "pages": 1,
-      "found": 28,
+      "found": 29,
       "category": "guoqi"
     },
     {
@@ -309,10 +309,10 @@
     {
       "channel": "ch34",
       "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "HTTP 412",
       "pages": 1,
-      "found": 1,
+      "found": 0,
       "category": "yinhang"
     },
     {
@@ -606,8 +606,8 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 28,
-      "latest": "2026-12-29"
+      "yearCount": 29,
+      "latest": "2026-12-30"
     },
     {
       "id": "ch22",
@@ -760,8 +760,10 @@
       "url": "https://www.cdb.com.cn",
       "note": "官方公告明确仅通过门户网站、中国公共招聘网和智联招聘发布；网申地址每年更换（如2027届cdb2027.zhaopin.com）。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "HTTP 412"
+      ],
       "yearCount": 1,
       "latest": "2026-09-11"
     },
@@ -816,7 +818,7 @@
   ],
   "counts": {
     "2026": {
-      "total": 307,
+      "total": 308,
       "byCategory": {
         "guokao": 2,
         "shengkao": 8,
@@ -825,7 +827,7 @@
         "teacher": 22,
         "yiliao": 55,
         "junren": 8,
-        "guoqi": 58,
+        "guoqi": 59,
         "yinhang": 17
       }
     }
@@ -833,10 +835,10 @@
   "years": [
     2026
   ],
-  "total": 307,
+  "total": 308,
   "detailErrors": 0,
-  "newThisRun": 5,
-  "okFeeds": 22,
+  "newThisRun": 7,
+  "okFeeds": 21,
   "failedFeeds": [
     {
       "channel": "ch03",
@@ -963,6 +965,15 @@
       "pages": 1,
       "found": 0,
       "category": "yiliao"
+    },
+    {
+      "channel": "ch34",
+      "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
+      "ok": false,
+      "error": "HTTP 412",
+      "pages": 1,
+      "found": 0,
+      "category": "yinhang"
     }
   ]
 }
