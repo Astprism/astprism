@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31 09:38:32",
-  "generatedAtUtc": "2026-12-31T01:35:03Z",
+  "generatedAt": "2026-12-31 13:53:39",
+  "generatedAtUtc": "2026-12-31T05:49:38Z",
   "year": 2026,
   "today": "2026-12-31",
   "schedule": [
@@ -174,8 +174,8 @@
     {
       "channel": "ch15",
       "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/index.shtml",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "HTTP 504",
       "pages": 1,
       "found": 0,
       "category": "yiliao"
@@ -183,8 +183,8 @@
     {
       "channel": "ch15",
       "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/tzgg/index.shtml",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "HTTP 504",
       "pages": 1,
       "found": 0,
       "category": "yiliao"
@@ -525,8 +525,11 @@
       "url": "https://wsjk.ln.gov.cn",
       "note": "栏目：辽宁省卫生健康委直属事业单位公开招聘、公示公告。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
+      "ok": false,
+      "errors": [
+        "HTTP 504",
+        "HTTP 504"
+      ],
       "yearCount": 0,
       "latest": ""
     },
@@ -835,8 +838,8 @@
   ],
   "total": 309,
   "detailErrors": 0,
-  "newThisRun": 5,
-  "okFeeds": 22,
+  "newThisRun": 4,
+  "okFeeds": 20,
   "failedFeeds": [
     {
       "channel": "ch03",
@@ -927,6 +930,24 @@
       "pages": 1,
       "found": 0,
       "category": "teacher"
+    },
+    {
+      "channel": "ch15",
+      "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/index.shtml",
+      "ok": false,
+      "error": "HTTP 504",
+      "pages": 1,
+      "found": 0,
+      "category": "yiliao"
+    },
+    {
+      "channel": "ch15",
+      "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/tzgg/index.shtml",
+      "ok": false,
+      "error": "HTTP 504",
+      "pages": 1,
+      "found": 0,
+      "category": "yiliao"
     },
     {
       "channel": "ch16",
