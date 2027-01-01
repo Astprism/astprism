@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31 13:53:39",
-  "generatedAtUtc": "2026-12-31T05:49:38Z",
-  "year": 2026,
-  "today": "2026-12-31",
+  "generatedAt": "2027-01-01 09:47:40",
+  "generatedAtUtc": "2027-01-01T01:44:21Z",
+  "year": 2027,
+  "today": "2027-01-01",
   "schedule": [
     "08:30",
     "13:00"
@@ -15,7 +15,7 @@
       "ok": true,
       "error": "",
       "pages": 2,
-      "found": 2,
+      "found": 0,
       "category": "guokao"
     },
     {
@@ -78,7 +78,7 @@
       "ok": true,
       "error": "",
       "pages": 1,
-      "found": 1,
+      "found": 0,
       "category": "shiye"
     },
     {
@@ -86,7 +86,7 @@
       "url": "https://rsj.shenyang.gov.cn/zwgkzdgz/jycyxx/sydwzlxx/",
       "ok": true,
       "error": "",
-      "pages": 2,
+      "pages": 1,
       "found": 0,
       "category": "shiye"
     },
@@ -113,7 +113,7 @@
       "url": "https://jyt.ln.gov.cn/jyt/gk/gsgg/index.shtml",
       "ok": true,
       "error": "",
-      "pages": 2,
+      "pages": 1,
       "found": 0,
       "category": "teacher"
     },
@@ -122,8 +122,8 @@
       "url": "https://jyt.ln.gov.cn/jyt/gk/zxtz/index.shtml",
       "ok": true,
       "error": "",
-      "pages": 2,
-      "found": 1,
+      "pages": 1,
+      "found": 0,
       "category": "teacher"
     },
     {
@@ -131,7 +131,7 @@
       "url": "https://jyj.shenyang.gov.cn/tzgg/",
       "ok": true,
       "error": "",
-      "pages": 5,
+      "pages": 1,
       "found": 0,
       "category": "teacher"
     },
@@ -140,7 +140,7 @@
       "url": "https://www.sysksy.cn/ksdt/ksdt/",
       "ok": true,
       "error": "",
-      "pages": 4,
+      "pages": 1,
       "found": 0,
       "category": "teacher"
     },
@@ -149,7 +149,7 @@
       "url": "https://www.sysksy.cn/ksdt/sydwzpks/tzgg/",
       "ok": true,
       "error": "",
-      "pages": 4,
+      "pages": 1,
       "found": 0,
       "category": "teacher"
     },
@@ -174,8 +174,8 @@
     {
       "channel": "ch15",
       "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/index.shtml",
-      "ok": false,
-      "error": "HTTP 504",
+      "ok": true,
+      "error": "",
       "pages": 1,
       "found": 0,
       "category": "yiliao"
@@ -183,8 +183,8 @@
     {
       "channel": "ch15",
       "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/tzgg/index.shtml",
-      "ok": false,
-      "error": "HTTP 504",
+      "ok": true,
+      "error": "",
       "pages": 1,
       "found": 0,
       "category": "yiliao"
@@ -231,7 +231,7 @@
       "ok": true,
       "error": "",
       "pages": 1,
-      "found": 7,
+      "found": 0,
       "category": "junren"
     },
     {
@@ -240,7 +240,7 @@
       "ok": true,
       "error": "",
       "pages": 1,
-      "found": 3,
+      "found": 0,
       "category": "junren"
     },
     {
@@ -249,7 +249,7 @@
       "ok": true,
       "error": "",
       "pages": 1,
-      "found": 29,
+      "found": 0,
       "category": "guoqi"
     },
     {
@@ -258,7 +258,7 @@
       "ok": true,
       "error": "",
       "pages": 1,
-      "found": 15,
+      "found": 0,
       "category": "guoqi"
     },
     {
@@ -276,7 +276,7 @@
       "ok": true,
       "error": "",
       "pages": 1,
-      "found": 20,
+      "found": 0,
       "category": "guoqi"
     },
     {
@@ -285,7 +285,7 @@
       "ok": true,
       "error": "",
       "pages": 1,
-      "found": 7,
+      "found": 0,
       "category": "yinhang"
     },
     {
@@ -294,7 +294,7 @@
       "ok": true,
       "error": "",
       "pages": 1,
-      "found": 5,
+      "found": 0,
       "category": "yinhang"
     },
     {
@@ -303,16 +303,16 @@
       "ok": true,
       "error": "",
       "pages": 1,
-      "found": 1,
+      "found": 0,
       "category": "yinhang"
     },
     {
       "channel": "ch34",
       "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
-      "ok": true,
-      "error": "",
+      "ok": false,
+      "error": "HTTP 412",
       "pages": 1,
-      "found": 1,
+      "found": 0,
       "category": "yinhang"
     },
     {
@@ -330,7 +330,7 @@
       "ok": true,
       "error": "",
       "pages": 1,
-      "found": 3,
+      "found": 0,
       "category": "yinhang"
     }
   ],
@@ -344,7 +344,7 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 2,
+      "yearCount": 0,
       "latest": "2026-10-13"
     },
     {
@@ -386,7 +386,7 @@
         "URLError: <urlopen error timed out>",
         "URLError: <urlopen error timed out>"
       ],
-      "yearCount": 8,
+      "yearCount": 0,
       "latest": "2026-09-28"
     },
     {
@@ -401,7 +401,7 @@
         "URLError: <urlopen error timed out>",
         "URLError: <urlopen error timed out>"
       ],
-      "yearCount": 177,
+      "yearCount": 0,
       "latest": "2026-12-23"
     },
     {
@@ -413,7 +413,7 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 1,
+      "yearCount": 0,
       "latest": "2026-10-29"
     },
     {
@@ -452,7 +452,7 @@
         "URLError: <urlopen error timed out>",
         "URLError: <urlopen error timed out>"
       ],
-      "yearCount": 1,
+      "yearCount": 0,
       "latest": "2026-12-23"
     },
     {
@@ -476,7 +476,7 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 1,
+      "yearCount": 0,
       "latest": "2026-12-08"
     },
     {
@@ -515,7 +515,7 @@
         "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
         "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
       ],
-      "yearCount": 3,
+      "yearCount": 0,
       "latest": "2026-12-18"
     },
     {
@@ -525,11 +525,8 @@
       "url": "https://wsjk.ln.gov.cn",
       "note": "栏目：辽宁省卫生健康委直属事业单位公开招聘、公示公告。",
       "has_feed": true,
-      "ok": false,
-      "errors": [
-        "HTTP 504",
-        "HTTP 504"
-      ],
+      "ok": true,
+      "errors": [],
       "yearCount": 0,
       "latest": ""
     },
@@ -545,7 +542,7 @@
         "URLError: <urlopen error timed out>",
         "URLError: <urlopen error timed out>"
       ],
-      "yearCount": 24,
+      "yearCount": 0,
       "latest": "2026-12-18"
     },
     {
@@ -559,7 +556,7 @@
       "errors": [
         "HTTP 403"
       ],
-      "yearCount": 3,
+      "yearCount": 0,
       "latest": "2026-11-21"
     },
     {
@@ -573,7 +570,7 @@
       "errors": [
         "HTTP 405"
       ],
-      "yearCount": 30,
+      "yearCount": 0,
       "latest": "2026-12-23"
     },
     {
@@ -585,7 +582,7 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 8,
+      "yearCount": 0,
       "latest": "2026-12-08"
     },
     {
@@ -609,7 +606,7 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 29,
+      "yearCount": 0,
       "latest": "2026-12-30"
     },
     {
@@ -645,7 +642,7 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 15,
+      "yearCount": 0,
       "latest": "2026-12-30"
     },
     {
@@ -669,7 +666,7 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 20,
+      "yearCount": 0,
       "latest": "2026-12-30"
     },
     {
@@ -705,7 +702,7 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 7,
+      "yearCount": 0,
       "latest": "2026-12-21"
     },
     {
@@ -717,7 +714,7 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 5,
+      "yearCount": 0,
       "latest": "2026-09-04"
     },
     {
@@ -741,7 +738,7 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 1,
+      "yearCount": 0,
       "latest": "2026-01-07"
     },
     {
@@ -763,9 +760,11 @@
       "url": "https://www.cdb.com.cn",
       "note": "官方公告明确仅通过门户网站、中国公共招聘网和智联招聘发布；网申地址每年更换（如2027届cdb2027.zhaopin.com）。",
       "has_feed": true,
-      "ok": true,
-      "errors": [],
-      "yearCount": 1,
+      "ok": false,
+      "errors": [
+        "HTTP 412"
+      ],
+      "yearCount": 0,
       "latest": "2026-09-11"
     },
     {
@@ -789,7 +788,7 @@
       "has_feed": true,
       "ok": true,
       "errors": [],
-      "yearCount": 3,
+      "yearCount": 0,
       "latest": "2026-10-30"
     },
     {
@@ -838,8 +837,8 @@
   ],
   "total": 309,
   "detailErrors": 0,
-  "newThisRun": 4,
-  "okFeeds": 20,
+  "newThisRun": 0,
+  "okFeeds": 21,
   "failedFeeds": [
     {
       "channel": "ch03",
@@ -932,24 +931,6 @@
       "category": "teacher"
     },
     {
-      "channel": "ch15",
-      "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/index.shtml",
-      "ok": false,
-      "error": "HTTP 504",
-      "pages": 1,
-      "found": 0,
-      "category": "yiliao"
-    },
-    {
-      "channel": "ch15",
-      "url": "https://wsjk.ln.gov.cn/wsjk/lnswsjkwzssydwgkzp/tzgg/index.shtml",
-      "ok": false,
-      "error": "HTTP 504",
-      "pages": 1,
-      "found": 0,
-      "category": "yiliao"
-    },
-    {
       "channel": "ch16",
       "url": "https://www.lnrsks.com/html/sydw_zhaopingonggao/",
       "ok": false,
@@ -984,6 +965,15 @@
       "pages": 1,
       "found": 0,
       "category": "yiliao"
+    },
+    {
+      "channel": "ch34",
+      "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
+      "ok": false,
+      "error": "HTTP 412",
+      "pages": 1,
+      "found": 0,
+      "category": "yinhang"
     }
   ]
 }
