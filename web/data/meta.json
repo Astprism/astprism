@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02 09:37:50",
-  "generatedAtUtc": "2027-01-02T01:34:32Z",
+  "generatedAt": "2027-01-02 13:41:44",
+  "generatedAtUtc": "2027-01-02T05:38:21Z",
   "year": 2027,
   "today": "2027-01-02",
   "schedule": [
@@ -310,7 +310,7 @@
       "channel": "ch34",
       "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
       "ok": false,
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "error": "HTTP 412",
       "pages": 1,
       "found": 0,
       "category": "yinhang"
@@ -762,7 +762,7 @@
       "has_feed": true,
       "ok": false,
       "errors": [
-        "URLError: <urlopen error [Errno 101] Network is unreachable>"
+        "HTTP 412"
       ],
       "yearCount": 0,
       "latest": "2026-09-11"
@@ -970,7 +970,7 @@
       "channel": "ch34",
       "url": "http://www.cdb.com.cn/xwzx/xxgg/zpgg/",
       "ok": false,
-      "error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+      "error": "HTTP 412",
       "pages": 1,
       "found": 0,
       "category": "yinhang"
